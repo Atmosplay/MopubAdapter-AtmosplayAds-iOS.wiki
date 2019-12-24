@@ -47,7 +47,7 @@ To specify a custom event using the mopub.com webpage, please complete the follo
 		```
 		AtmosplayInterstitialCustomEvent
 		```
-		- rewardedVideo
+		- RewardedVideo
 		```
 		AtmosplayRewardedVideoCustomEvent
 		```
