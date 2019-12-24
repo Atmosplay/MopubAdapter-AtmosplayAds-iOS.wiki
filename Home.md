@@ -52,6 +52,12 @@ To specify a custom event using the mopub.com webpage, please complete the follo
 		AtmosplayRewardedVideoCustomEvent
 		```
 
+	- The parameters are in Json format. Please keep in mind that the parameters cannot contain spaces and is case sensitive. The parameters for each ad format can be found in the descriptions following this section.
+
+	```
+	{"AppID":"YOUR_APP_ID","AdUnitID":"YOUR_ADUNIT_ID"}
+	```
+
 <img src='resources/app_adunit_setup.png'>
 
 # TestID
